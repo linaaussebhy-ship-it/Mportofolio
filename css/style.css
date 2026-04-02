@@ -1,0 +1,222 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* VARIABLES (couleurs pro) */
+:root {
+    --primary: #6C63FF;
+    --secondary: #2F2E41;
+    --accent: #FF6584;
+    --light: #F5F5F5;
+    --dark: #222;
+}
+
+/* BODY */
+body {
+    font-family: Arial, sans-serif;
+    background: var(--light);
+    color: var(--dark);
+    line-height: 1.6;
+}
+
+/* HEADER */
+header {
+    background: rgb(255, 255, 255);
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: var(--secondary);
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: var(--primary);
+}
+
+/* HERO */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px 40px;
+    flex-wrap: wrap;
+}
+
+.hero-text {
+    max-width: 500px;
+}
+
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* BUTTON */
+.btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 20px;
+    background: var(--primary);
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.btn:hover {
+    background: var(--accent);
+}
+
+/* SECTIONS */
+section {
+    padding: 50px 40px;
+}
+
+/* PROJECTS */
+.projects {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    width: 300px;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* FORM */
+form {
+    max-width: 400px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: var(--secondary);
+    color: white;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav {
+        display: none;
+    }
+}
+/* SECTION CONTACT */
+.contact {
+    padding: 60px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* TITRES */
+.contact h1,
+.contact h2 {
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+/* TEXTE */
+.contact p {
+    text-align: center;
+    max-width: 500px;
+    margin-bottom: 20px;
+    color: #555;
+}
+
+/* FORMULAIRE */
+.contact form {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    width: 100%;
+    max-width: 400px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    margin-bottom: 30px;
+    animation: fadeInUp 0.8s ease;
+}
+
+/* LABEL */
+.contact label {
+    font-weight: bold;
+}
+
+/* INPUT */
+.contact input,
+.contact textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    outline: none;
+    transition: 0.3s;
+}
+
+/* EFFET FOCUS */
+.contact input:focus,
+.contact textarea:focus {
+    border-color: #6C63FF;
+    box-shadow: 0 0 5px rgba(108,99,255,0.3);
+}
+
+/* BOUTON */
+.contact button.btn {
+    width: 100%;
+    border: none;
+    cursor: pointer;
+}
+
+/* HOVER */
+.contact button.btn:hover {
+    transform: scale(1.03);
+}
+
+/* ANIMATION */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .contact form {
+        width: 90%;
+    }
+} 
